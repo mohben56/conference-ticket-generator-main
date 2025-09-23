@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Frontend Mentor | Conference ticket generator</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="conteneur">
+    <img src="./assets/images/pattern-squiggly-line-bottom-desktop.svg" alt="squigglyBottom" class="imgDessous">
+    <img src="./assets/images/pattern-squiggly-line-top.svg" alt="squigglyTop" class="imgDessus">
+    <img src="./assets/images/pattern-lines.svg" alt="patternLines" class="imgLines">
+    <img src="./assets/images/pattern-circle.svg" alt="patternCircle" class="imgCercles">
+    <div id="form">
+      <img src="./assets/images/logo-full.svg" alt="full">
+      <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+      <p>Secure your spot at next year's biggest coding conference.</p>
+      <div class="formulaire">
+        Upload Avatar
+        <div id="drop-zone">
+          <img src="./assets/images/icon-upload.svg" alt="upload">
+          Drag and drop or click to upload
+          <input type="file" id="file-input" multiple hidden>
+        </div>
+        <div id="upload-file">
+          <img src="./assets/images/icon-info.svg" alt="info">
+          Upload your photo (JPG or PNG, max size: 500KB).
+        </div>
+        <div id="erreur-file">
+          <img src="./assets/images/icon-info.svg" alt="info">
+          Please upload a photo png or jpeg, under 500Ko
+        </div>
+        Full Name
+        <div id="nom-zone">
+          <input type="text" id="nom-input">
+        </div>
+        Email Address
+        <div id="email-zone">
+          <input type="email" id="email-input" placeholder="example@email.com">
+        </div>
+        <div id="erreur-email">
+          <img src="./assets/images/icon-info.svg" alt="info">
+          Please enter a valid email adresse
+        </div>
+        GitHub Username
+        <div id="username-zone">
+          <input type="text" id="username-input" placeholder="@yourusername">
+        </div>
+        <button id="btn">Generate My Ticket</button>  
+      </div>
+    </div> 
+    <div id="ticket">
+      <img src="./assets/images/logo-full.svg" alt="full">
+      <h1>Congrats, <span id="ticket-name">jonathan</span> ! Your ticket is ready.</h1>
+<p>We've emailed your ticket to <br> <span id="ticket-email">jonatan@email.com</span> and will send updates in <br> the run up to the event.</p>
+      <div class="ticket-ready">
+        <div class="fusion1">
+          <img src="./assets/images/logo-mark.svg" alt="mark">
+          <p>
+            Coding Conf <br>
+            <span>Jan 31, 2025 / Austin, TX </span>
+          </p>
+        </div>
+        <div class="fusion2">
+          <img id="ticket-avatar" src="./assets/images/image-avatar.jpg" alt="Avatar">
+          <div class="username">
+            <span id="ticket-fullname">Jonatan Kristof</span>
+            <div class="username-git">
+              <img src="./assets/images/icon-github.svg" alt="git">
+              <span id="ticket-username">@jonatankristof0101</span>
+            </div>
+          </div>
+        </div>
+        <div class="fusion3">
+          #01609
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./script.js" defer></script>
+  <!-- Form starts -->
+
+  Your Journey to Coding Conf 2025 Starts Here!
+
+  Secure your spot at next year's biggest coding conference.
+
+  Upload Avatar
+  Drag and drop or click to upload
+  Upload your photo (JPG or PNG, max size: 500KB).
+
+  Full Name
+
+  Email Address
+  example@email.com
+
+  GitHub Username
+  @yourusername
+
+  Generate My Ticket 
+
+  <!-- Form ends -->
+
+  <!-- Generated tickets starts -->
+
+  <!-- Congrats, Full Name -->! Your ticket is ready.
+
+  We've emailed your ticket to <!-- Email Address --> and will send updates in the run up to the event.
+
+  Coding Conf
+  Jan 31, 2025 / Austin, TX 
+
+  <!-- Generated tickets ends -->
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> 
+</body>
+</html>

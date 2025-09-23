@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+:root{
+--Neutral-0: hsl(0, 0%, 100%);
+--Neutral-300: hsl(252, 6%, 83%);
+--Neutral-500: hsl(245, 15%, 58%);
+--Neutral-700: hsl(245, 19%, 35%);
+--Neutral-900: hsl(248, 70%, 10%);
+--Orange-500: hsl(7, 88%, 67%);
+--Orange-700: hsl(7, 71%, 60%);
+--Gradient-text: hsl(7, 86%, 67%) to hsl(0, 0%, 100%);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color:black ;
+    color: var(--Neutral-0);
+    font-family:"Inconsolata", sans-serif ;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.conteneur{
+    width: 1000px;
+    height: 100vh;
+    background-image: url(./assets/images/background-desktop.png);
+    background-repeat: no-repeat;
+    background-size: 1000px;
+    background-position: center;
+    position: relative;
+}
+.conteneur .imgLines{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.conteneur .imgCercles{
+    width: 150px;
+    height: auto;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(-125%, 225%);
+}
+.conteneur .imgDessous{
+    width: 500px;
+    height: auto;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translateY(-20%);
+}
+.conteneur .imgDessus{
+    width: 300px;
+    height: auto;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(-20%, 50%);
+}
+.conteneur #form{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 0 12rem ;
+}
+#form img{
+    display: block;
+    margin-bottom: 2rem;
+}
+#form h1{
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+#form p{
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+.formulaire{
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    font-weight: 400;
+    font-size: 14px;
+}
+#drop-zone{
+    width: 400px;
+    height: 100px;
+    background-color:hsl(247, 52%, 25%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed var(--Neutral-0);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: border 0.3s;
+    padding: 0.5rem;
+}
+#drop-zone.dragover {
+  background: #f0f8ff;
+  border-color: steelblue;
+  color: steelblue;
+}
+#drop-zone:hover{
+    border: 1px solid var(--Neutral-0);
+}
+#drop-zone img {
+    max-width: 50px;
+    max-height: 50px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+#drop-zone div {
+    font-size: 12px;
+    text-align: center;
+}
+#file-input{
+    width: 100%;
+    height: 100%;
+}
+#upload-file{
+    height: 0;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    color: var(--Neutral-0);
+    margin-bottom: 1.5rem; 
+}
+#erreur-file, #erreur-email{
+    height: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    color: var(--Orange-700);
+    margin-bottom:  1.5rem; ;  
+} 
+#nom-zone, #email-zone, #username-zone{
+    width: 400px;
+    height: 40px;
+    border: 2px solid var(--Neutral-0);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+#nom-zone, #email-zone, #username-zone{
+    margin-bottom: 1rem;
+}
+#nom-zone:hover{
+    border: 4px double var(--Neutral-0);
+}
+#nom-zone:valid, #email-zone:valid, #username-zone:valid {
+    border-color: var(--Orange-500);
+}
+#nom-zone:invalid, #email-zone:invalid, #username-zone:invalid {
+    border-color: var(--Orange-700);
+}
+ #nom-input, #email-input, #username-input{
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    background-color:hsl(247, 52%, 25%) ;
+    padding: 0.5rem;
+    cursor: pointer;
+    color: var(--Neutral-0);
+    margin-bottom: 0.5rem;
+}
+#btn{
+   width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    background-color:var(--Orange-500) ;
+    cursor: pointer;
+    color: var(--Neutral-900);
+    padding: 0.5rem;
+}
+.conteneur #ticket{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 0 12rem ;
+}
+#ticket img{
+    display: block;
+    margin-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+#ticket h1{
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+#ticket p{
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    margin-bottom: 4rem;
+}
+#ticket p span,
+#ticket h1 span{
+    color: var(--Orange-500);
+}
+.ticket-ready{
+    width: 400px;
+    height: 200px;
+    border-left: 2px solid var(--Orange-500);
+    border-right: 2px solid var(--Orange-500);
+    border-radius: 12px;
+    background-image: url(./assets/images/pattern-ticket.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 8rem;
+    display: grid; 
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+.ticket-ready img {
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.fusion1{
+    height: 100px;
+    grid-column: 1/5;
+    grid-row: 1/2;
+    display: flex;
+    align-items: flex-start;
+    padding: 1rem;
+}
+.fusion1 img{
+    width: 25px;
+    height: auto;
+    display: block;
+}
+.fusion1 p{
+    font-weight: 700;
+    text-align: left;
+    margin-left: 0.5rem;
+}
+.fusion1 p span{
+    font-size: 12px;
+    color: var(--Neutral-300);
+    line-height: 2rem;
+}
+
+.fusion2{
+    height: 100px;
+    grid-column: 1/5;
+    grid-row: 2/3;
+    display: flex;
+    align-items: flex-end;
+    padding: 1rem;
+}
+.fusion2 img{
+    width: 50px;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 0;
+}
+.fusion2 .username{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0.5rem;
+}
+.fusion2 .username img{
+    width: 20px;
+    height: auto;
+    display: block;
+    margin-left: 0.5rem;
+}
+.username .username-git{
+    display: flex;
+    flex-direction: row; 
+    font-size: 12px;
+    color: var(--Neutral-300);
+    margin-top: 0.5rem;
+}
+.fusion3{
+    grid-column: 5/6;
+    grid-row: 1/3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+}
+.hide{
+    display: none !important;
+}
+
+
+
